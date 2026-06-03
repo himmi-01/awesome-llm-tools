@@ -1856,3 +1856,6 @@ directly with each provider before making decisions.
 ### Star Growth
 
 [![Star History Chart](https://api.star-history.com/svg?repos=dr-saad-la/awesome-llm-tools&type=Date)](https://star-history.com/#dr-saad-la/awesome-llm-tools&Date)
+
+
+- [EvalMonkey](https://github.com/Corbell-AI/evalmonkey) - A strictly local, open-source execution harness that enables developers to benchmark agents and inject chaos (prompt injection, schema mutation) to measure real-world reliability.
